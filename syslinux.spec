@@ -9,7 +9,7 @@ Version:	6.03
 Release:	7
 License:	GPLv2+
 Group:		System/Kernel and hardware
-Url:		https://syslinux.zytor.com/
+Url:		https://wiki.syslinux.org/wiki/index.php?title=The_Syslinux_Project
 Source0:	https://www.kernel.org/pub/linux/utils/boot/syslinux/%{name}-%{version}.tar.xz
 Source1:	pxelinux-help.txt
 Source2:	pxelinux-messages
